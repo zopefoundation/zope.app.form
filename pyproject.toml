@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.app.form"
-version = "7.1"
+version = "7.2.dev0"
 description = "The Original Zope 3 Form Framework"
 license = "ZPL-2.1"
 classifiers = [
