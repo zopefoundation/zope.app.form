@@ -7,6 +7,76 @@ requires = [
 ]
 build-backend = "setuptools.build_meta"
 
+
+[project]
+name = "zope.app.form"
+version = "7.1.dev0"
+description = "The Original Zope 3 Form Framework"
+license = "ZPL-2.1"
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: Implementation :: CPython",
+    "Programming Language :: Python :: Implementation :: PyPy",
+    "Natural Language :: English",
+    "Operating System :: OS Independent",
+    "Topic :: Internet :: WWW/HTTP",
+    "Framework :: Zope :: 3",
+]
+dynamic = ["readme"]
+requires-python = ">=3.11"
+authors = [
+    {name = "Zope Foundation and contributors",email = "zope-dev@zope.dev"},
+]
+maintainers = [
+    {name = "Plone Foundation and contributors",email = "zope-dev@zope.dev"},
+]
+dependencies = [
+    "transaction",
+    "zope.formlib >= 4.3",
+    "zope.browser >= 2.1",
+    "zope.browserpage >= 3.10.1",
+    "zope.browsermenu",
+    "zope.component",
+    "zope.configuration >= 4.4.0",
+    "zope.datetime",
+    "zope.exceptions",
+    "zope.i18n",
+    "zope.interface",
+    "zope.proxy",
+    "zope.publisher >= 4.3.1",
+    "zope.schema >= 4.4.2",
+    "zope.security",
+]
+keywords = ["zope3", "form", "widget", "zcml"]
+
+[project.optional-dependencies]
+test = [
+    "zc.sourcefactory",
+    "zope.container",
+    "zope.principalregistry",
+    "zope.site",
+    "zope.traversing",
+    "zope.app.appsetup",
+    "zope.testing",
+    "zope.testrunner >= 6.4",
+    "zope.app.wsgi >= 5.3",
+    "webtest",
+]
+
+[project.urls]
+Source = "https://github.com/zopefoundation/zope.app.form"
+Issues = "https://github.com/zopefoundation/zope.app.form/issues"
+Changelog = "https://raw.githubusercontent.com/zopefoundation/zope.app.form/master/CHANGES.rst"
+
 [tool.coverage.run]
 branch = true
 source = ["zope.app.form"]
@@ -29,3 +99,6 @@ exclude_lines = [
 
 [tool.coverage.html]
 directory = "parts/htmlcov"
+
+[tool.setuptools.dynamic]
+readme = {file = ["README.rst", "CHANGES.rst"]}
